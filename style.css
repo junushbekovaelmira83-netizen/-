@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background: #163A24;
+    width: 100%;
+}
+
+
+.container{
+    width: 1300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#header{
+    .header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        img{
+            width: 153px;
+            height: 58px;
+        }
+        button{
+            font-weight: 400;
+            font-size: 16px;
+            background: #198C36;
+            color: aliceblue;
+            border: none;
+            border-radius: 20px;
+            padding: 10px 20px;
+        }
+    }
+}
+
+#hero{
+    .hero{
+        margin-top: 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .hero-text{
+            width: 588px;
+            h1{
+                font-weight: 700;
+                font-size: 48px;
+                line-height: 58px;
+                color: #FFFFFF;
+            }
+            p{
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 30px;
+                color: #FFFFFF;
+                margin-top: 20px;
+            }
+            button{
+                margin-top: 40px;
+                font-weight: 400;
+                font-size: 16px;
+                background: #198C36;
+                color: aliceblue;
+                border: none;
+                border-radius: 20px;
+                padding: 10px 20px;
+            }
+        }
+        .hero-image{
+            img{
+                width: 500px;
+            }
+        }
+    }
+}
+
+#hr{
+    background: #FFFFFF;
+    .hr{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        igm{
+            width: 492px;
+        }
+
+        .hr-text{
+            color: #163A24;
+            h1{
+                font-size: 48px;
+                font-weight: 400;
+                line-height: 54px;
+            }
+            p{
+                font-size: 18px;
+                font-weight: 400;
+                margin-top: 20px;
+                line-height: 27px;
+
+            }
+        }
+    }
+}
+
+#card{
+    .card{
+        h1{
+            font-weight: 700;
+            font-size: 36px;
+            line-height: 44px;
+            color: #FFFFFF;
+            text-align: center;
+        }
+        .card-cards{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding: 40px 20px;
+            border-radius: 10px;
+            .card1, .card2, .card3{
+                background: #FFFFFF;
+                width: 370px;
+                height: 400px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                padding: 30px;
+                border-radius: 15px;
+
+            }
+            .card-p{
+                margin-top: 10px;
+                color: #163A24;
+            }
+
+            img{
+                width: 62px;
+                margin-top: 18px;
+            }
+            h1{
+                font-weight: 600;
+                font-size: 24px;
+                line-height: 35px;
+                color: #163A24;
+                justify-content: start;
+            }
+            p{
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 24px;
+                color: #163A24;
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+#footer{
+    .footer{
+        text-align: center;
+        hr{
+            color: darkgray;
+        }
+        p{
+            margin-top: 17px;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 21px;
+            color: #FFFFFF;
+            text-align: center;
+        }
+}
+
+}
+
+@media (max-width: 479px) {
+    .container{
+        width: 90%;
+        margin: 0 auto;
+        text-align: center;
+    
+    .hero{
+        flex-direction: column;
+        .hero-text, .hero-image{
+            width: 100%;
+            text-align: center;
+        }
+        .hero-image img{
+            width: 100%;
+        }
+    }
+
+    .hr{
+        flex-direction: column;
+        img{
+            width: 100%;
+        }
+        .hr-text{
+            text-align: center;
+            margin-top: 20px;
+        }
+
+    }
+    .card .card-cards{
+        flex-direction: column;
+        justify-content: center;
+        h1{
+            text-align: center;
+        }
+        gap: 20px;
+        .card1, .card2, .card3{
+            width: 100%;
+            text-align: center;
+            h1{
+                text-align: center;
+                align-items: center;
+            }
+            img{
+                margin: 0 auto;
+
+            }
+        }
+}
+    #footer .footer img{
+        margin: 0 auto;
+    }
+}
+}
